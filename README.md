@@ -2,9 +2,9 @@
 
 WebM to WAV Converter extracts an editable WAV file from a saved WebM video. Open the Audio Extractor extension in Chrome to prepare the soundtrack of a screen capture, a browser recording, or a presentation for an audio editing project.
 
-Download: https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github
+Download: [https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=webm-to-wav-converter&utm_content=text)
 
-[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)
+[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=webm-to-wav-converter&utm_content=text)
 
 ## A WAV track for the next editing step
 
@@ -34,4 +34,4 @@ Before importing the WAV into an editor, check its duration and listen at the be
 
 For a long screen capture, check both the video size and the intended WAV duration. Each input is limited to **128 MiB** and each output to **256 MiB**. A shorter passage reduces WAV size. Processing stays on your device and works offline after installation, one video at a time. Save the editing file before closing the workspace.
 
-**[Open Audio Extractor in the Chrome Web Store](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)**
+**[Open Audio Extractor in the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=webm-to-wav-converter&utm_content=text)**
